@@ -12,7 +12,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 from pathlib import Path
 
-PROVENANCE_SHA256 = "2055ba1d4e0f980ed85e0b9c2838c34117e807f35368ea03a08276d912b9e0e1"
+PROVENANCE_SHA256 = "15abae1aab381310abe424621bbd2964cb105bfff4adcf9508f52b15c8fad0c8"
 ROLES = {
     "ci.yml": "correctness",
     "pre-commit.yml": "hook-parity",
@@ -23,7 +23,7 @@ ROLES = {
     "scorecard.yml": "analysis",
 }
 CHECKOUT = "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1"
-SETUP_UV = "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d"
+SETUP_UV = "astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951"
 CODEQL_INIT = "github/codeql-action/init@915412ff23e8b7659517e607487dbeae018f2934"
 CODEQL_ANALYZE = "github/codeql-action/analyze@915412ff23e8b7659517e607487dbeae018f2934"
 SCORECARD = (
@@ -40,7 +40,7 @@ BASE_OPERATIONS: list[tuple[str, str]] = [
         "run",
         "mkdir -p .tool-cache/tmp .tool-cache/uv-cache .tool-cache/pre-commit .tool-cache/reports",
     ),
-    ("uses", "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d"),
+    ("uses", "astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951"),
     (
         "run",
         "uv venv --python 3.13.16 .venv\nuv pip sync --require-hashes --build-constraints requirements-dev.txt --python .venv/bin/python requirements-dev.txt",

@@ -173,7 +173,7 @@
         {
           "requirement": "PyYAML>=5.3.1",
           "selected_name": "pyyaml",
-          "selected_version": "6.0.3"
+          "selected_version": "6.0.4"
         },
         {
           "requirement": "stevedore>=1.20.0",
@@ -496,7 +496,7 @@
           "selected_version": "7.6.0"
         },
         {
-          "requirement": "cyclonedx-python-lib[validation] (>=8,<12)",
+          "requirement": "cyclonedx-python-lib[validation] (>=11.12,<12)",
           "selected_name": "cyclonedx-python-lib",
           "selected_version": "11.12.0"
         },
@@ -517,8 +517,8 @@
         }
       ],
       "active_extras": [],
-      "installed_metadata_path": "cyclonedx_bom-7.5.0.dist-info/METADATA",
-      "installed_metadata_sha256": "54ad9c010940e946c70392463c63449f7b608ca6ca91523d387989f5130875a5",
+      "installed_metadata_path": "cyclonedx_bom-9.0.2.dist-info/METADATA",
+      "installed_metadata_sha256": "d7b8e203f187d6abe6f3c8f965de391be76522b742a512ff6ce26ebf36045f85",
       "licence_classifiers": [
         "License :: OSI Approved :: Apache Software License"
       ],
@@ -528,7 +528,7 @@
       "purpose": "Actual development-environment software inventory.",
       "requires_dist": [
         "chardet (>=5.1,!=6.*,<8)",
-        "cyclonedx-python-lib[validation] (>=8,<12)",
+        "cyclonedx-python-lib[validation] (>=11.12,<12)",
         "packageurl-python (>=0.11,<2)",
         "packaging (>=22,<27)",
         "pip-requirements-parser (>=32,<33)",
@@ -537,14 +537,14 @@
       "requires_python": ">=3.9,<4",
       "role": "direct",
       "source_artifact": {
-        "bytes": 61392,
-        "filename": "cyclonedx_bom-7.5.0-py3-none-any.whl",
+        "bytes": 62388,
+        "filename": "cyclonedx_bom-9.0.2-py3-none-any.whl",
         "kind": "bdist_wheel",
-        "sha256": "a3020e225107214a66cb9c79ae83e3a71640a06d4ff3a0e2f9cb0d238f7061fd",
-        "url": "https://files.pythonhosted.org/packages/39/f6/4da2674038e1558b93872dc6a3d10172be60db05c5ca9a5e5de73b3edd7e/cyclonedx_bom-7.5.0-py3-none-any.whl"
+        "sha256": "80db0bba11a2dcfdabd7383e374ad3b0aab9d359bb107ff12dd0e8da85bd2398",
+        "url": "https://files.pythonhosted.org/packages/ed/e3/742e63a76ab4706305ad030118b008f35a9763d2f94d3679ba6fccf6104b/cyclonedx_bom-9.0.2-py3-none-any.whl"
       },
-      "source_metadata_observation_sha256": "2e0f10d34ea712b5eca491f01fff0f364d843f088792833f3964f99694f9b946",
-      "version": "7.5.0"
+      "source_metadata_observation_sha256": "f972af9c8c9704aa71be802887c28a34c0ecc1edacc93e1e6dfc9db50b8050c8",
+      "version": "9.0.2"
     },
     {
       "active_dependencies": [
@@ -1473,7 +1473,7 @@
         {
           "requirement": "pyyaml>=5.1",
           "selected_name": "pyyaml",
-          "selected_version": "6.0.3"
+          "selected_version": "6.0.4"
         },
         {
           "requirement": "watchdog>=2.0",
@@ -1593,7 +1593,7 @@
         {
           "requirement": "pyyaml>=5.1",
           "selected_name": "pyyaml",
-          "selected_version": "6.0.3"
+          "selected_version": "6.0.4"
         }
       ],
       "active_extras": [],
@@ -2371,7 +2371,7 @@
       "licence_expression": "MIT",
       "licence_label": null,
       "name": "poetry-core",
-      "purpose": "Selected source-wheel builder required for REUSE.",
+      "purpose": "Pinned build backend of the REUSE source archive; the selected REUSE wheel needs no build.",
       "requires_dist": [],
       "requires_python": ">=3.10, <4.0",
       "role": "direct",
@@ -2405,7 +2405,7 @@
         {
           "requirement": "pyyaml>=5.1",
           "selected_name": "pyyaml",
-          "selected_version": "6.0.3"
+          "selected_version": "6.0.4"
         },
         {
           "requirement": "virtualenv>=20.10.0",
@@ -2414,8 +2414,8 @@
         }
       ],
       "active_extras": [],
-      "installed_metadata_path": "pre_commit-4.6.2.dist-info/METADATA",
-      "installed_metadata_sha256": "9bc6183a5087af76ef837daba7a8eda0ba2d7b75dfeccfdaee0fe3687dd1905b",
+      "installed_metadata_path": "pre_commit-4.7.0.dist-info/METADATA",
+      "installed_metadata_sha256": "6e8ac1ff53ee27dde25df4f3fbccdb4c2f869c06215b28e21f4a85249f1d507a",
       "licence_classifiers": [],
       "licence_expression": null,
       "licence_label": "MIT",
@@ -2428,17 +2428,17 @@
         "pyyaml>=5.1",
         "virtualenv>=20.10.0"
       ],
-      "requires_python": ">=3.10",
+      "requires_python": ">=3.11",
       "role": "direct",
       "source_artifact": {
-        "bytes": 226202,
-        "filename": "pre_commit-4.6.2-py2.py3-none-any.whl",
+        "bytes": 226261,
+        "filename": "pre_commit-4.7.0-py2.py3-none-any.whl",
         "kind": "bdist_wheel",
-        "sha256": "e2dde9a75d3bce11bd3831c26d134df00a2803c1d818be6a0383c3dcda25dc4e",
-        "url": "https://files.pythonhosted.org/packages/45/e2/bbb7129c9e7999a6b8ee9cca3b66486c25c423ab5a75f34071798b74ce94/pre_commit-4.6.2-py2.py3-none-any.whl"
+        "sha256": "2e229038ad3656081b70c27913157e4b636ef306f643f024a8a8e3f0f7b2f877",
+        "url": "https://files.pythonhosted.org/packages/eb/83/ce0a196e4f7b20b11ce3aa1fc72fb973f64b7628d51c1b8aebad37fb7f81/pre_commit-4.7.0-py2.py3-none-any.whl"
       },
-      "source_metadata_observation_sha256": "69c5994b8ba41bc137d1ce23c495bebcabb059172c351a6f89bc00a5c2f84295",
-      "version": "4.6.2"
+      "source_metadata_observation_sha256": "a5e4b8131676e044f10f61201fc3695d3b4d26fb329cb2f7cea4e377be16f76a",
+      "version": "4.7.0"
     },
     {
       "active_dependencies": [
@@ -2508,7 +2508,7 @@
         {
           "requirement": "pyyaml",
           "selected_name": "pyyaml",
-          "selected_version": "6.0.3"
+          "selected_version": "6.0.4"
         }
       ],
       "active_extras": [],
@@ -2839,8 +2839,8 @@
     {
       "active_dependencies": [],
       "active_extras": [],
-      "installed_metadata_path": "pyyaml-6.0.3.dist-info/METADATA",
-      "installed_metadata_sha256": "03c3b415ed38d09faedc49360e930769b40c58f68585e6de00e2e4916a858d34",
+      "installed_metadata_path": "pyyaml-6.0.4.dist-info/METADATA",
+      "installed_metadata_sha256": "ad52ca347a4edcd0d4e10b51cd2e6e7107842313fa10c9206a70ce44ed65a760",
       "licence_classifiers": [
         "License :: OSI Approved :: MIT License"
       ],
@@ -2849,24 +2849,24 @@
       "name": "pyyaml",
       "purpose": "Safe workflow parsing without implicit boolean key conversion.",
       "requires_dist": [],
-      "requires_python": ">=3.8",
+      "requires_python": ">=3.10",
       "role": "direct",
       "source_artifact": {
-        "bytes": 801626,
-        "filename": "pyyaml-6.0.3-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+        "bytes": 838459,
+        "filename": "pyyaml-6.0.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
         "kind": "bdist_wheel",
-        "sha256": "0f29edc409a6392443abf94b9cf89ce99889a1dd5376d94316ae5145dfedd5d6",
-        "url": "https://files.pythonhosted.org/packages/74/27/e5b8f34d02d9995b80abcef563ea1f8b56d20134d8f4e5e81733b1feceb2/pyyaml-6.0.3-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl"
+        "sha256": "50588147ab2c6a59b5f990a4905db80899a6c2bd197e046a6201f1e67587e794",
+        "url": "https://files.pythonhosted.org/packages/70/f2/f280d52f22f6d9853517d02495c02fbf4c80214fae8ca498efa8605013da/pyyaml-6.0.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl"
       },
-      "source_metadata_observation_sha256": "c3f35597bc2f08cc990c2a5fe57bef6687b3a3d7c61d8b0ba4cc067777eb1def",
-      "version": "6.0.3"
+      "source_metadata_observation_sha256": "45e5d23e958fbc6502a0e96777921072545f2f2fb9978d27ef1a1ce9c180f765",
+      "version": "6.0.4"
     },
     {
       "active_dependencies": [
         {
           "requirement": "pyyaml",
           "selected_name": "pyyaml",
-          "selected_version": "6.0.3"
+          "selected_version": "6.0.4"
         }
       ],
       "active_extras": [],
@@ -3016,14 +3016,14 @@
           "selected_version": "0.4.27"
         },
         {
-          "requirement": "tomlkit (>=0.8)",
+          "requirement": "tomlkit (>=0.11.7)",
           "selected_name": "tomlkit",
           "selected_version": "0.15.1"
         }
       ],
       "active_extras": [],
-      "installed_metadata_path": "reuse-6.2.0.dist-info/METADATA",
-      "installed_metadata_sha256": "318d853f6fda36222b00244ae2690c510419a79b3c28544f9bd9f53c307c2f54",
+      "installed_metadata_path": "reuse-6.3.0.dist-info/METADATA",
+      "installed_metadata_sha256": "a8e3c76cf70a11c555b7cb9e182e4fa83fdd927a1b5ea865cbd187c673fdafc7",
       "licence_classifiers": [
         "License :: CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
         "License :: DFSG approved",
@@ -3046,19 +3046,19 @@
         "license-expression (>=21.6.14)",
         "python-debian (>=0.1.48)",
         "python-magic (>=0.4.12)",
-        "tomlkit (>=0.8)"
+        "tomlkit (>=0.11.7)"
       ],
       "requires_python": ">=3.10",
       "role": "direct",
       "source_artifact": {
-        "bytes": 1615611,
-        "filename": "reuse-6.2.0.tar.gz",
-        "kind": "sdist",
-        "sha256": "4feae057a2334c9a513e6933cdb9be819d8b822f3b5b435a36138bd218897d23",
-        "url": "https://files.pythonhosted.org/packages/05/35/298d9410b3635107ce586725cdfbca4c219c08d77a3511551f5e479a78db/reuse-6.2.0.tar.gz"
+        "bytes": 348530,
+        "filename": "reuse-6.3.0-py3-none-any.whl",
+        "kind": "bdist_wheel",
+        "sha256": "be6b598aa6d5cdf44af0da265572a72f0adcd30033857af874fd8607188259c1",
+        "url": "https://files.pythonhosted.org/packages/b5/28/2206a2fa719f303b40b2bc2b50ccf06f59d64d22f2106258b2cf141e4db3/reuse-6.3.0-py3-none-any.whl"
       },
-      "source_metadata_observation_sha256": "7184d4ddbab25ba44953cb274498c1a67f66613797777a4fe83a319d228dbbee",
-      "version": "6.2.0"
+      "source_metadata_observation_sha256": "1a84287fb84759aa73c656278ac840145ab4a3a4a5a446bb23f26ec52afc99a1",
+      "version": "6.3.0"
     },
     {
       "active_dependencies": [
@@ -3719,32 +3719,32 @@
     {
       "active_dependencies": [],
       "active_extras": [],
-      "installed_metadata_path": "zizmor-1.30.1.dist-info/METADATA",
-      "installed_metadata_sha256": "0bbcc2eb51ce690a1f2df9a697409713d72276d43870ea2563a595c31de8ca0e",
+      "installed_metadata_path": "zizmor-1.33.1.dist-info/METADATA",
+      "installed_metadata_sha256": "9349bbb12cafbe40cf642e56d21eb1dee420f817be9e165d952653c0aefea31a",
       "licence_classifiers": [],
       "licence_expression": null,
       "licence_label": "MIT",
       "name": "zizmor",
       "purpose": "Native workflow-policy inspection.",
       "requires_dist": [],
-      "requires_python": ">=3.10",
+      "requires_python": ">=3.11",
       "role": "direct",
       "source_artifact": {
-        "bytes": 9467893,
-        "filename": "zizmor-1.30.1-py3-none-manylinux_2_28_x86_64.whl",
+        "bytes": 10623554,
+        "filename": "zizmor-1.33.1-py3-none-manylinux_2_28_x86_64.whl",
         "kind": "bdist_wheel",
-        "sha256": "eee12266b793cb87ad4a7e3af2e72404f8a63e3de5eb099b80bf7b1cfd232a8e",
-        "url": "https://files.pythonhosted.org/packages/63/55/1900b53d34dcebc207cf3ceb7957b3748e8bb40958f062e3853ab72f2395/zizmor-1.30.1-py3-none-manylinux_2_28_x86_64.whl"
+        "sha256": "49eb92a95347e7da58c3123e4d5b297dbb6fe8ecc328e9db68df14c08e25e151",
+        "url": "https://files.pythonhosted.org/packages/49/bf/89961bcb9034e7c25af39f6e9d65d37eff9314b49034c2e2bb70ae42d818/zizmor-1.33.1-py3-none-manylinux_2_28_x86_64.whl"
       },
-      "source_metadata_observation_sha256": "ac8eb39ab1f9dae51b7da2d0e86cfa471173a866bb7501a16bda7e20da34da97",
-      "version": "1.30.1"
+      "source_metadata_observation_sha256": "0078528d79c947b078edde90dab2c237b4463b2e9514d158500ced985e33172d",
+      "version": "1.33.1"
     }
   ],
   "platform": "linux-x86_64",
   "python": "3.13.16",
   "qualification_limits": [
     "No fresh registry availability or vulnerability-audit result.",
-    "REUSE is installed from a locally built wheel of the selected source archive; installed METADATA is separately selected.",
+    "REUSE is installed from its published wheel; installed METADATA is separately selected.",
     "Executable-file presence does not prove command behaviour.",
     "Hosted workflow execution and complete foundation remain separately qualified."
   ],
@@ -3767,22 +3767,22 @@
     ],
     "file_sha256": {
       ".github/dependabot.yml": "7456aeb53f29d32ddbb63576bdc39a29d82e14d7a5b4ead883bff5d341c2849a",
-      ".github/workflows/ci.yml": "ef6228c3167e32e4166f61e623c811cf12c19d6ad5c21d17710bab2d17a45c34",
-      ".github/workflows/codeql.yml": "51a54c32e845ba6163a88bd681524ed36ccf75bbc94055b96a85946b94ba05b9",
-      ".github/workflows/docs.yml": "7e788ba49cd286b03b75dfc2f7f86cab0308cfd86c378d95d2188b42be3d609d",
-      ".github/workflows/pre-commit.yml": "ccd2bd9a7fa2b24ef9733df35c594b30826c0e02b610a33f17d2afaee860a276",
-      ".github/workflows/sbom.yml": "55303b40c023907b25d5d8ea70bb458248ff084cf2047cd89afe0593acbb699e",
+      ".github/workflows/ci.yml": "5ad59b3dbe41b5016818f44fb5b3b6109a87492e9174fa41d2cbd243bac882ec",
+      ".github/workflows/codeql.yml": "aa6eec00e3da2b3afa59099a2d8235143beeb6e493e004a6b6d784e1d56e8b35",
+      ".github/workflows/docs.yml": "6a4bda74586dfe1b12c0da6e5d46918c1a51c56bcf1aa458bb08c568de9c3861",
+      ".github/workflows/pre-commit.yml": "18c05119a932f59f77070525d3c1dc39b43ddcdcb88cd1b8c1bfeeb16d8bf064",
+      ".github/workflows/sbom.yml": "74670965ee0991f889dddfe603bbf451339664e2427113dcb8a8c4bb26752155",
       ".github/workflows/scorecard.yml": "a9bb1f481171298f4c402e58deaa58d7be14ffa2e83715c0e989f5473a0b5c4b",
-      ".github/workflows/security-audit.yml": "0f0128168bcc421970f986521de57f97fd8da2abcc7730a09a5539b36dafa0c9",
+      ".github/workflows/security-audit.yml": "03a8c26e25abea8847c4b5934a96184c470a33e11bc1904da21a1d7c6f233791",
       ".pre-commit-config.yaml": "bfe07ccfb5c3f404e91858766a71148dc43c5e43fef2d3bd5f625ef9c248d7d4",
       "Makefile": "955879dff97b38c2cb31628c262cf96b454d9121eca6ef2a3a508ee78e2cc770",
       "native-tool-provenance.json": "18671ad819c8d26068b15f7ac9ef42d85a2b4f7354a2f1cfbc70380fa9b6cce2",
       "pyproject.toml": "7cbd9914817ed421d8c52c3fb36e70f1a39a5e546236ddd6883815b3488658b8",
-      "requirements-dev.in": "1928fd345f9a07a0b6ed54980afd44cccb3a916dbf8d27a6437c48964aaca15e",
-      "requirements-dev.txt": "45ad3f2845bab60077bc9fd77abdc79f29bc133caff076e5142ce9fbfbc33c51",
+      "requirements-dev.in": "4a6d9866a841c67ec85b342ec49c1d5152facee1c71ab41da38260e0992fc072",
+      "requirements-dev.txt": "41c3fbb1be213704976b56e7d3fd23b21517d49145fb61609c48124921d122e1",
       "requirements-rejection.in": "a63cc44b3f93a3383c35307b0d7de4e81148ab201ccafec931b832e97c117889",
       "requirements-rejection.txt": "96330358d0148a7b7c7d15fe96ddf995ddf3778c96a59e968e051cc45d03ed03",
-      "workflow-provenance.json": "2055ba1d4e0f980ed85e0b9c2838c34117e807f35368ea03a08276d912b9e0e1"
+      "workflow-provenance.json": "15abae1aab381310abe424621bbd2964cb105bfff4adcf9508f52b15c8fad0c8"
     },
     "installed_metadata_sha256": {
       "mkdocs-1.6.1.dist-info/METADATA": "fc27725a75617c8fa3a63108f1086ec2149071d6f8edf790a30b586f7700b34e",
@@ -3812,7 +3812,7 @@
       "webcolors-25.10.0.dist-info/METADATA": "53b0da874b2e90dd8f1ccaa9c75c41e8db9107eb2568fc7a4e605b71c955d099",
       "lark-1.3.1.dist-info/METADATA": "730d3f056045a9096bc0a65e4faccae53fe7f3634055174d4b8245cd19cb4cde",
       "sortedcontainers-2.4.0.dist-info/METADATA": "eedf115109e215001e904da0882851beae50b03c0b0161a8b9e74b7cfd679473",
-      "reuse-6.2.0.dist-info/METADATA": "318d853f6fda36222b00244ae2690c510419a79b3c28544f9bd9f53c307c2f54",
+      "reuse-6.3.0.dist-info/METADATA": "a8e3c76cf70a11c555b7cb9e182e4fa83fdd927a1b5ea865cbd187c673fdafc7",
       "cfgv-3.5.0.dist-info/METADATA": "ae126b80e15f39d0feff7368cefea2ea6478fdcedcde52918d0f58b668e19137",
       "uv-0.13.10.dist-info/METADATA": "259f224aadba475409cf47e7d1dbf8bb5338fabe2c3435c0c905261bb96a0914",
       "defusedxml-0.7.1.dist-info/METADATA": "369d3cef64870daf849fba711cb8d05a7efe3c8d9ab0f763adc34079fe378bb1",
@@ -3842,7 +3842,7 @@
       "tomli_w-1.2.0.dist-info/METADATA": "66e81ac2e41775b5ebddcfbb9f4ae77158e4c5739fd52d231e14f2fffda9c8de",
       "types_markdown-3.10.2.20260712.dist-info/METADATA": "fee42e3e71c4a1e1637f0d7a2b30231a5ac535eb5668d684f7c79f657051a0d3",
       "uri_template-1.3.0.dist-info/METADATA": "3a8c53a915e5755c13b09faa29a4211fcff0c6ee188a169fc02cc092d89f46bc",
-      "pre_commit-4.6.2.dist-info/METADATA": "9bc6183a5087af76ef837daba7a8eda0ba2d7b75dfeccfdaee0fe3687dd1905b",
+      "pre_commit-4.7.0.dist-info/METADATA": "6e8ac1ff53ee27dde25df4f3fbccdb4c2f869c06215b28e21f4a85249f1d507a",
       "isoduration-20.11.0.dist-info/METADATA": "440045201154827793cad24bafbd54deca6800819259e3b17f6edbc06ca7b56b",
       "boolean_py-5.0.dist-info/METADATA": "9e43aeae17a73073abee61deb5fb267dfdf0eeb67d6e3123270b52aac5ed87fa",
       "rfc3986_validator-0.1.1.dist-info/METADATA": "feddd8265433ba7be465e1649b486ec83c4c78f593f36284e7ae6d655cae163c",
@@ -3853,7 +3853,7 @@
       "pymdown_extensions-12.1.dist-info/METADATA": "d780346efe68684d3d320e86bf3b8464b1f26f85499f2e580d1b999ba46017e1",
       "urllib3-2.8.0.dist-info/METADATA": "10898c620e8007c030e07fa5622b68358a43010025dfbd78a1cb797699de2bb4",
       "babel-2.18.0.dist-info/METADATA": "11399bc03a6b81fd20e8b82823392052a8db969a8ef150382b0cf5996afcf41a",
-      "pyyaml-6.0.3.dist-info/METADATA": "03c3b415ed38d09faedc49360e930769b40c58f68585e6de00e2e4916a858d34",
+      "pyyaml-6.0.4.dist-info/METADATA": "ad52ca347a4edcd0d4e10b51cd2e6e7107842313fa10c9206a70ce44ed65a760",
       "jinja2-3.1.6.dist-info/METADATA": "68c5548fb67c4132a13898d9b31ec50c6bea2abdd915d921f214355c3a6499c8",
       "tzdata-2026.4.dist-info/METADATA": "b022fde14c390c66d53c9cbccf614ebfa7224c453b1b5bec11f2923beaa7c96a",
       "packaging-26.3.dist-info/METADATA": "70fdb89fc4d4a9a043bf7372b8972bcc883fddff34ab55e9cf80d73875384763",
@@ -3881,12 +3881,12 @@
       "jsonschema_specifications-2025.9.1.dist-info/METADATA": "35abd41757f32b4ea24756920ded47b70173d77cbc052a5a6d3ab583b2e8d89d",
       "rich-15.0.0.dist-info/METADATA": "fad34fc603fac4481bf81f8dd629492fc302c0ec31909c86644751512afb2e3b",
       "identify-2.6.20.dist-info/METADATA": "83427f3660c7851cdb165c22b5b2822dccf65be42cecdd6c1bc76a1809e968c0",
-      "cyclonedx_bom-7.5.0.dist-info/METADATA": "54ad9c010940e946c70392463c63449f7b608ca6ca91523d387989f5130875a5",
+      "cyclonedx_bom-9.0.2.dist-info/METADATA": "d7b8e203f187d6abe6f3c8f965de391be76522b742a512ff6ce26ebf36045f85",
       "fqdn-1.6.0.dist-info/METADATA": "3baa3c9f310023b1ea28d08f35a2179ca4dd624149902d0e0dbdd68dcac58db0",
       "markdown-3.11.dist-info/METADATA": "84a4d674fdc3fc155d45301db416b52c4268e9d6def1a06e186c25472fbbbcb8",
       "mkdocstrings_python-2.0.11.dist-info/METADATA": "6273ad12dc6203b7206489f559e198f9a6c3c6d45a0bfe5b7236a754204a3723",
       "pip-26.2.1.dist-info/METADATA": "3a561005822841f2c45f442f6c7a7505172c8c376c9fe274d876c8ac912968cb",
-      "zizmor-1.30.1.dist-info/METADATA": "0bbcc2eb51ce690a1f2df9a697409713d72276d43870ea2563a595c31de8ca0e",
+      "zizmor-1.33.1.dist-info/METADATA": "9349bbb12cafbe40cf642e56d21eb1dee420f817be9e165d952653c0aefea31a",
       "execnet-2.1.2.dist-info/METADATA": "7343015d62b2eaa1841ec06a7c7c132aeb482921f73ab6e0fd18331495684c61",
       "ast_serialize-0.13.1.dist-info/METADATA": "f6005532f49c7c552572bfab83625c00b7d6fb886067d416da0601c28111acf7"
     }
