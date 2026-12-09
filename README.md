@@ -20,6 +20,7 @@ RANDOMNESS-WITNESS — repository foundation
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![REUSE status](https://api.reuse.software/badge/github.com/anulum/randomness-witness)](https://api.reuse.software/info/github.com/anulum/randomness-witness)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17624/badge)](https://www.bestpractices.dev/projects/17624)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24986030.svg)](https://doi.org/10.5281/zenodo.24986030)
 
 Randomness Witness is being built to preserve the exact source, capture, processing and statistical scope of bitstreams used in stochastic computing. This checkout contains repository validation tooling and documentation. Full foundation qualification is in progress. There is no installed source-qualification package, acquisition runner, public certification command or qualified source certificate.
 
@@ -47,7 +48,7 @@ The intended certificate binds one actual source implementation, complete meanin
 
 ## Documentation and support
 
-Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff). No hosted service, released package, DOI, performed battery, physical acquisition or statistical suitability is claimed.
+Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff). No hosted service, released package, performed battery, physical acquisition or statistical suitability is claimed.
 
 ## Licence
 
