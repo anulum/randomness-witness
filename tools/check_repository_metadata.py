@@ -24,7 +24,7 @@ LIFECYCLE = "public_repository"
 PUBLIC_REMOTE = "https://github.com/anulum/randomness-witness"
 PROFILE_SHA256 = "f453a70eae008c41f8d26a1f495ec3636f64739bcedb9caac0bdf8774300905c"
 STANDARD_SHA256 = "8421674a61444474447fad2f4d2bfc54dc5a1ea12ae988785e57dbcab385938c"
-LOCK_SHA256 = "41c3fbb1be213704976b56e7d3fd23b21517d49145fb61609c48124921d122e1"
+LOCK_SHA256 = "bbd60f57465503fbdc1f7e51ed17d7d62a43a4ac6a71e5fbb34e54a69ffbbdb3"
 MAX_INPUT_BYTES = 1_048_576
 
 
@@ -102,9 +102,9 @@ def repository_schema() -> dict[str, object]:
         "standard_sha256": {"const": STANDARD_SHA256},
     }
     python = {
-        "actual_version": {"const": "3.13.16"},
+        "actual_version": {"const": "3.13.18"},
         "design_baseline": {"const": "3.13"},
-        "supported_range": {"const": ">=3.13.16,<3.14"},
+        "supported_range": {"const": ">=3.13.18,<3.14"},
         "development_lock_sha256": {"const": LOCK_SHA256},
     }
     properties = {
@@ -169,9 +169,9 @@ def _selected_metadata() -> dict[str, object]:
             "standard_sha256": STANDARD_SHA256,
         },
         "tooling_python": {
-            "actual_version": "3.13.16",
+            "actual_version": "3.13.18",
             "design_baseline": "3.13",
-            "supported_range": ">=3.13.16,<3.14",
+            "supported_range": ">=3.13.18,<3.14",
             "development_lock_sha256": LOCK_SHA256,
         },
     }
@@ -233,7 +233,7 @@ def validate_repository_metadata(root: Path) -> Report:
     except ValueError:
         return Report((Issue("invocation", "invalid_root", 4),))
     reasons: list[Issue] = []
-    if sys.version_info != (3, 13, 16, "final", 0):
+    if sys.version_info != (3, 13, 18, "final", 0):
         reasons.append(Issue("tooling_python", "interpreter_not_selected", 3))
     schema = _read(root, "schemas/repository-domain.schema.json", 4)
     if isinstance(schema, Issue):

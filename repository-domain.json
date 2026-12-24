@@ -13,10 +13,10 @@
   "qualified_owned_schema_ids": [],
   "repository_name": "RANDOMNESS-WITNESS",
   "tooling_python": {
-    "actual_version": "3.13.16",
+    "actual_version": "3.13.18",
     "design_baseline": "3.13",
-    "development_lock_sha256": "41c3fbb1be213704976b56e7d3fd23b21517d49145fb61609c48124921d122e1",
-    "supported_range": ">=3.13.16,<3.14"
+    "development_lock_sha256": "bbd60f57465503fbdc1f7e51ed17d7d62a43a4ac6a71e5fbb34e54a69ffbbdb3",
+    "supported_range": ">=3.13.18,<3.14"
   },
   "validation_profile": {
     "id": "gotm.enterprise-repository-tier0.local-scaffold",
