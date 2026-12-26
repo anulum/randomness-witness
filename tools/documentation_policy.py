@@ -17,9 +17,11 @@ from dataclasses import dataclass
 from pathlib import Path
 
 MAX_BYTES = 2_097_152
+#: Path of the published documentation on its host, as site_url in mkdocs.yml gives it.
+SITE_PATH = "/randomness-witness/"
 SELECTED_INPUTS = {
-    "mkdocs.yml": "08cc2cf054024ef7aaf2a9e6e456f5db4b09d0837ae657e99593a526f26a7a46",
-    "tools/documentation_hooks.py": "0599ad30b3a4af30c55e2e316cbfc9547e7a75ab1e5c26d1df81ae29105c5232",
+    "mkdocs.yml": "782c66757f00f2eb353747d75390bbac8c57263dc300767a71b459e3fabaaf0f",
+    "tools/documentation_hooks.py": "4892c5f56a594688497c3f70ecef74e499ab21a74ef7547f301a3a1c3f0a44ff",
     "CITATION.cff": "4bd84ec55366ccb0edf9ba0555916f4f8557abe0d52496ee39e9a5be9ad5ca72",
     ".zenodo.json": "c532307a1e4579b998a8feb4ce4af912dac267afcdaf1ebb72411a58568dd059",
 }
@@ -63,6 +65,8 @@ API_MODULES = frozenset(
         "workflow_rules",
         "workflow_yaml",
         "check_documentation",
+        "check_accessibility",
+        "command_runner",
         "documentation_html",
         "documentation_policy",
         "documentation_hooks",

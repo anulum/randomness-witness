@@ -48,3 +48,5 @@ Repository foundation and validation tooling are being prepared. There is no rel
 - The dependency chain is up to date: the development lock moves rpds-py to 2026.12.2; the rejection lock moves coverage to 7.18.0. The dependency receipt records what moved, and every pinned digest follows the changed files.
 - The dependency chain is up to date: the development lock moves markdown to 3.11.5 and adds conventional-pre-commit 4.5.0, rumdl 0.4.4, taplo 0.9.3, typos 1.53.0 and yamllint 1.38.0. The dependency receipt records what moved, and every pinned digest follows the changed files.
 - The dependency chain is up to date: the development lock adds shellcheck-py 0.12.0.1. The dependency and workflow receipts record what moved, and every pinned digest follows the changed files.
+
+<!-- releases -->
