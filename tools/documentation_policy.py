@@ -21,7 +21,7 @@ MAX_BYTES = 2_097_152
 SITE_PATH = "/randomness-witness/"
 SELECTED_INPUTS = {
     "mkdocs.yml": "782c66757f00f2eb353747d75390bbac8c57263dc300767a71b459e3fabaaf0f",
-    "tools/documentation_hooks.py": "4892c5f56a594688497c3f70ecef74e499ab21a74ef7547f301a3a1c3f0a44ff",
+    "tools/documentation_hooks.py": "4dd1a8720015ff62c3944d45c55b9a142c89849a290d323e0ba2ae779c461287",
     "CITATION.cff": "4bd84ec55366ccb0edf9ba0555916f4f8557abe0d52496ee39e9a5be9ad5ca72",
     ".zenodo.json": "c532307a1e4579b998a8feb4ce4af912dac267afcdaf1ebb72411a58568dd059",
 }
@@ -185,7 +185,7 @@ def validate_documentation_configuration(root: Path) -> DocumentationReport:
 
     Parameters
     ----------
-    root : pathlib.Path
+    root : Path
         Caller-selected checkout; no builder or documented module is invoked.
 
     Returns
