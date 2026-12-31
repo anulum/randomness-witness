@@ -22,7 +22,7 @@ REPOSITORY_NAME = "RANDOMNESS-WITNESS"
 LIFECYCLE = "public_repository"
 #: The canonical public remote: the lower-case repository name under the owner account.
 PUBLIC_REMOTE = "https://github.com/anulum/randomness-witness"
-LOCK_SHA256 = "e13bb2c334df7dae39bbbf4646823436b43d039bf716a39ae01e2ea93c87559f"
+LOCK_SHA256 = "256ff436a0cade010784d34cbfd401ae07a1cadcbd0c171439b9d3d29dcd860f"
 MAX_INPUT_BYTES = 1_048_576
 
 
