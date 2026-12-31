@@ -196,7 +196,7 @@ CHANGELOG_FRAGMENT = re.compile(
     r"changelog\.d/[a-z0-9]+(?:-[a-z0-9]+)*\.(?:added|changed|fixed|removed|security)\.md"
 )
 SELECTED_CONFIGURATION = {
-    ".semgrep.yml": "439f89a937317e0f7e9bc4b4f8a65e9d88021606e14dd9184439442e9af17938",
+    ".semgrep.yml": "aedcf41295315e805c5736470b37c2e90eab1b7cc32795a9a33d9e6db5e5e6b2",
     "lychee.toml": "1e477bdd3e99619c07eb11d48ac72f92255f4bf50279e48388e8b3fbf6ef9165",
     ".vale.ini": "2af93d39b891ded50f8afbeef7363d61716f2bd22e4f8fc566bfb1ee1c86ae69",
     ".vale/styles/House/British.yml": "ff0fc37bc096382be1c0ec6b0005b5360285a780a560f2b9a9697a992b3d2ff9",
