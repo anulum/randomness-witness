@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 # Commercial license available
-# © Concepts 1996–2026 Miroslav Šotek. All rights reserved.
-# © Code 2020–2026 Miroslav Šotek. All rights reserved.
+# © Concepts 1996–2027 Miroslav Šotek. All rights reserved.
+# © Code 2020–2027 Miroslav Šotek. All rights reserved.
 # ORCID: 0009-0009-3560-0851
 # Contact: www.anulum.li | protoscience@anulum.li
 # RANDOMNESS-WITNESS — development dependency alignment
@@ -22,7 +22,7 @@ from typing import TextIO, TypedDict, cast
 
 from bootstrap_native_tools import bootstrap_native_tools
 
-PROVENANCE_SHA256 = "e50d4cc9e0362869d29799eca098ff4fe47825b069327d9e06dd50ed32e564ce"
+PROVENANCE_SHA256 = "8235fb6968e8b67bd139ffe84bd84d99b1c3ca414ff55875237e9be610612834"
 MAX_INPUT_BYTES = 2_097_152
 
 

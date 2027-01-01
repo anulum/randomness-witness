@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 # Commercial license available
-# © Concepts 1996–2026 Miroslav Šotek. All rights reserved.
-# © Code 2020–2026 Miroslav Šotek. All rights reserved.
+# © Concepts 1996–2027 Miroslav Šotek. All rights reserved.
+# © Code 2020–2027 Miroslav Šotek. All rights reserved.
 # ORCID: 0009-0009-3560-0851
 # Contact: www.anulum.li | protoscience@anulum.li
 # RANDOMNESS-WITNESS — local repository metadata validation
@@ -22,7 +22,7 @@ REPOSITORY_NAME = "RANDOMNESS-WITNESS"
 LIFECYCLE = "public_repository"
 #: The canonical public remote: the lower-case repository name under the owner account.
 PUBLIC_REMOTE = "https://github.com/anulum/randomness-witness"
-LOCK_SHA256 = "256ff436a0cade010784d34cbfd401ae07a1cadcbd0c171439b9d3d29dcd860f"
+LOCK_SHA256 = "981ba53a1ae3f7868e6f1bfed3564eea309234d77289367adaecb93dfe44e4cd"
 MAX_INPUT_BYTES = 1_048_576
 
 
